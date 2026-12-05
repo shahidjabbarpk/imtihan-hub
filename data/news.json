@@ -1,6 +1,22 @@
 {
- "updatedAt": "2026-12-04T23:22:01.196Z",
+ "updatedAt": "2026-12-05T08:06:04.514Z",
  "items": [
+  {
+   "id": "a7aaddc60fbd",
+   "title": "Police books 3 UHS employees over MDCAT test marks tampering",
+   "body": "Source: Pakistan Connect",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE56UE1QSnhpSllqc3pHWWd0a3d2V3dpR3Q5YllNX0RfTHJaT2w1eGtGYTZoVm9uOGRKTWdJc1ZGbEtva0p3bHNaRE1QekZLSWxITUljNy1rQlVjMjZsdVFUcEhzZnkxTjlQMmlCeGUxQQ?oc=5",
+   "date": "2026-12-05",
+   "tag": "MDCAT"
+  },
+  {
+   "id": "a57c9991cd32",
+   "title": "BISE DG Khan 9th Class Result 2026 Date Officially Announced",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS1BLWE5HcjFMU2l4UjJsTXduVVRfN2NxdEJRV29KdXFSRXQ4UlIzSGsyNnl6ZzRxMEJtTEdoWjZUYlFuTGpPSVNtVWhyWjZVXzBveC13Y1BEQ3pRQi03c19idC1jZDF2QS1mSXVFNXk0bUR6RXBKeUN1ckwtZGRMdl9iOTJLb0paVW5BN2FXbw?oc=5",
+   "date": "2026-12-04",
+   "tag": "Result"
+  },
   {
    "id": "90d986143175",
    "title": "BISE Lahore 12th Class Result Gazette 2026 Officially Released",
@@ -26,10 +42,50 @@
    "tag": "Result"
   },
   {
+   "id": "98270f014588",
+   "title": "BISE Gujranwala Board 12th Class Position Holders 2026",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVVdUXzNtWjFsdGRVLUZIbmNoR0hndDg4NGlnd1lqMFF5eWItczZ4cUtISE9sOWpPVjVMdkhDd2dzRW5jTE1Zb3U1RHNoTGNmeEt1ZnplT292REt2aEdGMXRHWUswVnhMME94NWc3YzBYQ0w5RU9oOE5ocmF3Rjg2VTRSLTA5M1U?oc=5",
+   "date": "2026-12-04",
+   "tag": "Result"
+  },
+  {
    "id": "de91c97b6d9b",
    "title": "BISE Peshawar 11th Class Result Gazette 2026 Officially Released",
    "body": "Source: TechJuice",
    "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOHJGY181RDJuZWZUNkFfSTY3cms5MmNFVTdKMWtXaWQzc3N6RFhxUGVmMVJ2R0lLMThQNVl1UXpLRS1PNkREZFRsQ2lpT3p6Z1ZkRm1sVmJqTEg5cjNNbXdTcHRaTGg2WEowYk5NY0hlTGYySGx6bGM5aUhxQ05LNXZsVnpRODF6OEtEeGt1QVJsMDZQ?oc=5",
+   "date": "2026-12-04",
+   "tag": "Result"
+  },
+  {
+   "id": "ae3fae4cf282",
+   "title": "BISE Gujranwala Announces SSC Part-I Result 2026",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE40cUZJeDhTVGZyeXNlMkpmTC1qbVZINGtvNEVNTGZSX055MDFiV2NXdFVxVG5fZlhJLWxOb05kNzRzYjZfMDlRcHFxbXJ6X2kzRy12aTYtU1pZbFNvb3ZwU1ZYR3pXUzFtSDZfLUhpcGxLeE9vWjZSTXdhUGFDYWM?oc=5",
+   "date": "2026-12-04",
+   "tag": "Result"
+  },
+  {
+   "id": "704e2cbf1672",
+   "title": "Bahawalpur Board 12th Class Result 2026 Released",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZYWNzQXFlNjNZM2c3X3dkYkZKanM2MkFqNFFOam1KaFhUQ21zdVpwa0ZxOUZ0LVpoNUkwRkJRRkxmV2xtVXd6QkJUSXFjcjllS2liS2JSRVhMVUJWSTI2eGRUQ3dwMVVYQ1FiSHRtbkNiTGVHUjkzNm5FSEVXekU?oc=5",
+   "date": "2026-12-04",
+   "tag": "Result"
+  },
+  {
+   "id": "606b9fb34069",
+   "title": "BISE Gujranwala SSC Part-II Result 2026: Complete Statistical Breakdown",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQzl3cVM1UXJLTWhHT1ZScHFRb3FXZXV3a0pNOVl2Q09PZ1U0VlJNaUFKRDVQZjB6ZDRnQ25sLXBzSE9qaEo3RjNLNDdCdEM2Ung1MC1rY1FhOHZRdjNlbmRiWVRwUTVhc09sdi13VEhZZkRneVhsc2k5VG9sU00tQVc1dWx3cUJRaDRpUGxDU3hrRlVMX2xONGJXdGE?oc=5",
+   "date": "2026-12-04",
+   "tag": "Result"
+  },
+  {
+   "id": "7a9cc334043e",
+   "title": "BISE Lahore 11th Class Result 2026 Gazette & Key Statistics",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPUG5iMU9SNlpxLUZtb3U3RGxxVlNzVWdTZFlwaThKaS1EYVZscnpZNERwUnZXYzI5M1dWSXQtRmVJYzBpQTRTZDNxaWRSc2NuZFlXa3psNDBPb0R2a2lwaE1OS1RtRkVMVmFOTG1hUDl3Q2NmcE81Z1Z5VzZIRHR4UUdjdXdJWS1nTGNr?oc=5",
    "date": "2026-12-04",
    "tag": "Result"
   },
@@ -66,6 +122,14 @@
    "tag": "Result"
   },
   {
+   "id": "acdc1ea60a08",
+   "title": "FBISE Matric Result Gazette 2026 Officially Released",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbEtCSDU4YWFnTTdaSUdHV3FTYWxiX2gtRUFFMTE2TzRMWk5FQXFuSUt6cFVsMy0xdGRyRzhnVWg0VEx6MzNpb1k2QV9KU20xd0lpZjJDUEVXcG1mbHdFVk1kVXJkNUZZMktBN09hX3lJUTJpNjBpTWZhTXA1QUNPMXJrb3g?oc=5",
+   "date": "2026-12-04",
+   "tag": "Result"
+  },
+  {
    "id": "fcdff1bbb455",
    "title": "FBISE HSSC Part II 2026 Result Gazette Officially Released",
    "body": "Source: TechJuice",
@@ -82,10 +146,18 @@
    "tag": "Result"
   },
   {
-   "id": "a57c9991cd32",
-   "title": "BISE DG Khan 9th Class Result 2026 Date Officially Announced",
+   "id": "26d9bf338015",
+   "title": "BISE Lahore Releases 9th Class Results 2026 Gazette",
    "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS1BLWE5HcjFMU2l4UjJsTXduVVRfN2NxdEJRV29KdXFSRXQ4UlIzSGsyNnl6ZzRxMEJtTEdoWjZUYlFuTGpPSVNtVWhyWjZVXzBveC13Y1BEQ3pRQi03c19idC1jZDF2QS1mSXVFNXk0bUR6RXBKeUN1ckwtZGRMdl9iOTJLb0paVW5BN2FXbw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNV2pWUm41MFhablcwSEtTY3Z1WTJrUlNuRHBVcHhYZGh3YUZ2eXViSjkzVjNYa29ld3YxbVE1ZkFIdUhNWUdKRHE1bll6UUdsQnZEVTJWdFdnRDM2M2xEaG1LMDV6dzBrbk9WQ3RpTlNtaE1CWmV5eHlEbGtlMmV0eDJlNA?oc=5",
+   "date": "2026-12-04",
+   "tag": "Result"
+  },
+  {
+   "id": "d0a441ad5993",
+   "title": "FBISE HSSC Part I Results 2026 Officially Announced",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3ozRW5Nelp3RU9OVW5EaWNMTmNVOU9qM0lXZ1Q4OWZ0QjVKcFhwUFU5T21fVG9uaEJhSFFhOXpaZXhaRTQ0M0NmZHl2VEVoa0N6ems4SV9iRXV0cEFVVkwyeElYVXlSUmNxUjR5NDRIWmtxcGtKeFRYQlN3WjZJRWQ2dw?oc=5",
    "date": "2026-12-04",
    "tag": "Result"
   },
@@ -146,14 +218,6 @@
    "tag": "CSS / Jobs"
   },
   {
-   "id": "70e4f9f298a4",
-   "title": "BISE D.G. Khan Class 10 Result 2026 Officially Announced",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVlNNSHc0ZWJmaGl1RWowbVlCUHh4NkNjTDdqaE1SOTNoWW1VX2l2azd2RmhRczlueHFxU0I1SEVvOFBQSUQzUmw5ZktISkwyTlhKQTZkWnBOWklXNnJ6YV9YVlp4RE9HcVNrb2NFYzluakVHYXd3Uk54bXA1QnFSQnBjdW1KU2RN?oc=5",
-   "date": "2026-12-03",
-   "tag": "Result"
-  },
-  {
    "id": "0b15301ac9a7",
    "title": "Lahore Board Announces 10th Class Second Annual Result Date",
    "body": "Source: Bloom Pakistan",
@@ -190,14 +254,6 @@
    "title": "BISE Rawalpindi HSSC Part-II Result Gazette 2026 Officially Released",
    "body": "Source: TechJuice",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOamtHWFlId0Nrby1Za21MOFU0Vy1BQU9Dc01CV0RZY0pzU3EwTUV6bGJHc3dvZTNHaEdzY3U2Y1NKalI3LVNSdHdkRVBFQ3V1czZkWWlSdExYdWdpZDNwWFNxczBiSnBEajZtakxyZVhHWmcybDAzZ3NudmpwRkFkeXpyLUZMMUlpRi15Ny12RmlIeEFoY1laRVFB?oc=5",
-   "date": "2026-12-03",
-   "tag": "Result"
-  },
-  {
-   "id": "c19c31b64ce0",
-   "title": "BISE Sargodha Matric Result 2026 Released Online",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VdmxqN3p3NUJiLVktdV8xR2swN1hUTURLclZ3bzdMRU9iN1BZRDJfamg2WWxGMjJjbWVXTjZ6eGI5YlNiX0o4c3JCcFpwVDhMMENna1FNYzJrSzdjZWdCYV9lWlExc2laQ28tOFZqSTJkOElwRDQ0SEg2QWhpZ0U?oc=5",
    "date": "2026-12-03",
    "tag": "Result"
   },
@@ -258,14 +314,6 @@
    "tag": "Result"
   },
   {
-   "id": "98270f014588",
-   "title": "BISE Gujranwala Board 12th Class Position Holders 2026",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQVVdUXzNtWjFsdGRVLUZIbmNoR0hndDg4NGlnd1lqMFF5eWItczZ4cUtISE9sOWpPVjVMdkhDd2dzRW5jTE1Zb3U1RHNoTGNmeEt1ZnplT292REt2aEdGMXRHWUswVnhMME94NWc3YzBYQ0w5RU9oOE5ocmF3Rjg2VTRSLTA5M1U?oc=5",
-   "date": "2026-12-03",
-   "tag": "Result"
-  },
-  {
    "id": "485cb3fd0702",
    "title": "BISE DG Khan HSSC Part II Result Gazette 2026 Officially Released",
    "body": "Source: TechJuice",
@@ -314,14 +362,6 @@
    "tag": "Result"
   },
   {
-   "id": "acdc1ea60a08",
-   "title": "FBISE Matric Result Gazette 2026 Officially Released",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbEtCSDU4YWFnTTdaSUdHV3FTYWxiX2gtRUFFMTE2TzRMWk5FQXFuSUt6cFVsMy0xdGRyRzhnVWg0VEx6MzNpb1k2QV9KU20xd0lpZjJDUEVXcG1mbHdFVk1kVXJkNUZZMktBN09hX3lJUTJpNjBpTWZhTXA1QUNPMXJrb3g?oc=5",
-   "date": "2026-12-03",
-   "tag": "Result"
-  },
-  {
    "id": "a545dc3fd69a",
    "title": "FBISE Announces SSC Part I & II Result Date for 2026",
    "body": "Source: TechJuice",
@@ -338,34 +378,10 @@
    "tag": "Result"
   },
   {
-   "id": "70d747fc9c98",
-   "title": "FBISE Intermediate Result 2026 Expected Date Announced for Part I and Part II",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDY4Rk9VajgyWUN5LXF6ZDZZTHpyZ29RYm11Q3FHcVNfd3FLT3IxTVo2and3MTRuSDk0UzIweThTVHVkZHl0T0xHX3R2MVEtS09kcEFrWkptdE1aQkxCazZPcEpYX3FyUktINjBKZzhJZDR5YnBBS1FHbW9iR3lES3p2NDk2QVdvSUx0TmRmd2g1RC1jSnhyOTFuUGFoeDJGVm5uV0J3?oc=5",
-   "date": "2026-12-03",
-   "tag": "Result"
-  },
-  {
-   "id": "46d6da5edea2",
-   "title": "BISE Bahawalpur Matric Result Gazette 2026 Officially Released",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeDBpTkVGNmtYaTI3MXNYakZZVTh5VHFnQW9ZYmZaTWN2ZmlFamVENE0tNnQzTFFqdVJRVTNrVFltdkFLX1pwVDJ3UE5QVVJDVGxZT1NTeTJPT244eTBKLU9DdmN2bE5Wa21leVRmMkdFUFpJYzNTMy1lMDA1VklWMFk0aXVkc184NlQzaWJWaVlXZw?oc=5",
-   "date": "2026-12-03",
-   "tag": "Result"
-  },
-  {
    "id": "0dbc42fceac6",
    "title": "Lahore board announces dates for second annual exam results",
    "body": "Source: Daily Times",
    "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOek9nRnAzVE1YTHVKZjBvc042R1NTMFFBM25KNjdqOHhadDBCWmh0YlNKUG5HNlFUUVFZZFhKOWhjMTRwQXliNGRvUzVtN3Bid252T3FtSkc4TG5iaXU1b1pROWNZcml1U29NY09uSExoOUNKemZ6UC1BUUx1dk1sUk9IODV2ZkNkeDZLX1Fxdy15TjkzYWM5OERn?oc=5",
-   "date": "2026-12-03",
-   "tag": "Result"
-  },
-  {
-   "id": "d0a441ad5993",
-   "title": "FBISE HSSC Part I Results 2026 Officially Announced",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZ3ozRW5Nelp3RU9OVW5EaWNMTmNVOU9qM0lXZ1Q4OWZ0QjVKcFhwUFU5T21fVG9uaEJhSFFhOXpaZXhaRTQ0M0NmZHl2VEVoa0N6ems4SV9iRXV0cEFVVkwyeElYVXlSUmNxUjR5NDRIWmtxcGtKeFRYQlN3WjZJRWQ2dw?oc=5",
    "date": "2026-12-03",
    "tag": "Result"
   },
@@ -434,6 +450,38 @@
    "tag": "Scholarship"
   },
   {
+   "id": "70e4f9f298a4",
+   "title": "BISE D.G. Khan Class 10 Result 2026 Officially Announced",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVlNNSHc0ZWJmaGl1RWowbVlCUHh4NkNjTDdqaE1SOTNoWW1VX2l2azd2RmhRczlueHFxU0I1SEVvOFBQSUQzUmw5ZktISkwyTlhKQTZkWnBOWklXNnJ6YV9YVlp4RE9HcVNrb2NFYzluakVHYXd3Uk54bXA1QnFSQnBjdW1KU2RN?oc=5",
+   "date": "2026-12-03",
+   "tag": "Result"
+  },
+  {
+   "id": "c19c31b64ce0",
+   "title": "BISE Sargodha Matric Result 2026 Released Online",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5VdmxqN3p3NUJiLVktdV8xR2swN1hUTURLclZ3bzdMRU9iN1BZRDJfamg2WWxGMjJjbWVXTjZ6eGI5YlNiX0o4c3JCcFpwVDhMMENna1FNYzJrSzdjZWdCYV9lWlExc2laQ28tOFZqSTJkOElwRDQ0SEg2QWhpZ0U?oc=5",
+   "date": "2026-12-03",
+   "tag": "Result"
+  },
+  {
+   "id": "70d747fc9c98",
+   "title": "FBISE Intermediate Result 2026 Expected Date Announced for Part I and Part II",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPaDY4Rk9VajgyWUN5LXF6ZDZZTHpyZ29RYm11Q3FHcVNfd3FLT3IxTVo2and3MTRuSDk0UzIweThTVHVkZHl0T0xHX3R2MVEtS09kcEFrWkptdE1aQkxCazZPcEpYX3FyUktINjBKZzhJZDR5YnBBS1FHbW9iR3lES3p2NDk2QVdvSUx0TmRmd2g1RC1jSnhyOTFuUGFoeDJGVm5uV0J3?oc=5",
+   "date": "2026-12-03",
+   "tag": "Result"
+  },
+  {
+   "id": "46d6da5edea2",
+   "title": "BISE Bahawalpur Matric Result Gazette 2026 Officially Released",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNeDBpTkVGNmtYaTI3MXNYakZZVTh5VHFnQW9ZYmZaTWN2ZmlFamVENE0tNnQzTFFqdVJRVTNrVFltdkFLX1pwVDJ3UE5QVVJDVGxZT1NTeTJPT244eTBKLU9DdmN2bE5Wa21leVRmMkdFUFpJYzNTMy1lMDA1VklWMFk0aXVkc184NlQzaWJWaVlXZw?oc=5",
+   "date": "2026-12-03",
+   "tag": "Result"
+  },
+  {
    "id": "8fa44d1fc893",
    "title": "Lahore Board announces dates for matric, intermediate second annual examination results",
    "body": "Source: 24NewsHD",
@@ -498,14 +546,6 @@
    "tag": "Result"
   },
   {
-   "id": "3a97df92c7c9",
-   "title": "BISE Lahore SSC Part-II Result 2026: Complete Statistical Breakdown",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc19UWWNuYjdJb256aXUtQ2VrXzVYUzNGN1IyRnVwNTFTTTB5NHlwT0ZKOFE5RmY3b3Vqdk40UTlVblh1MDBRWGt4QnpfdDBCYk83eERsMG1KR0VUbzdCV2xmN3psaXozRFZPZVZuSmhoSl9tbzFUS2MtTXhCd0k2ZUxiQkpuSDBsUlQwcDNzMWZTNXZXSi1j?oc=5",
-   "date": "2026-12-02",
-   "tag": "Result"
-  },
-  {
    "id": "d203da481eaa",
    "title": "Gujranwala Board 12th Class Result 2026 Released",
    "body": "Source: TechJuice",
@@ -514,18 +554,18 @@
    "tag": "Result"
   },
   {
-   "id": "8361eb3960b5",
-   "title": "FBISE 9th and 10th Class Second Annual Result 2026: Check Online Results",
-   "body": "Source: The Opinion",
-   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHpMRTRwZTNYdFJ3RzZlS2VDSWtvbUtCcThKSjJrZ0xvTVFEY3c1TERPQlZESmpJRm9SN2NrSDM5UTdKS2NNYXZ4X1BIOUtCUUlNZFd2SDREX09SY2g5cW5faEZVOXpucURubGFEX1VCeklBX2haTkNJZ1B5cUxRdGU0aDAtbXlrZnQ2UWF0Q2FOcGw1WlZCOTItdWtMUjM4UkEtNg?oc=5",
+   "id": "5701f6f3356a",
+   "title": "BISE Faisalabad Sets Dates for Position Holders, Intermediate Results",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbGh3cFpOZUV1MkxGYUQyel9EcDFoNHQ2OWVNUGRsSFNKTFBiRG01MFhJcGpuMHBIQUdJRTVmZE5tMjZBNEZDRzhRVUI4VTc1RnJ3UUNxT3EwczRyUXJnR2JNVEkxM1lTWXlZczFJZnlyX3lVaktjMWVqaHpSZ1c2NU0wLURPR3VHUkpsekpyVjBWZ0FMR2VxRUlR?oc=5",
    "date": "2026-12-02",
    "tag": "Result"
   },
   {
-   "id": "e7193eee8a76",
-   "title": "FBISE announces matric second annual examination results 2026: How to check online",
-   "body": "Source: Daily Pakistan",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQVlEck9zUjduUUpERjRaT2ZkT1paMllOX1NkUk9IT3ZMcXRQTkVGZUh0elNCeTZxSnJ6azhWTTZJcXVwNHpfLXlRQUxqalB1RUZsUmlQZU1rd3A4MXNNYUt6SjJyZnNiU0pjc0EwVGQyNmdDNGc0aVNqX1ZHd1hfRHlWa2VCbDJiY1ZSNjN3QS1EWUR0MFNGNGptU19Wa1hwNXktQXdfWW95QTR2T2NQWjREeFhUbXM1ODZEM1pSLUNWYmM?oc=5",
+   "id": "8361eb3960b5",
+   "title": "FBISE 9th and 10th Class Second Annual Result 2026: Check Online Results",
+   "body": "Source: The Opinion",
+   "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORHpMRTRwZTNYdFJ3RzZlS2VDSWtvbUtCcThKSjJrZ0xvTVFEY3c1TERPQlZESmpJRm9SN2NrSDM5UTdKS2NNYXZ4X1BIOUtCUUlNZFd2SDREX09SY2g5cW5faEZVOXpucURubGFEX1VCeklBX2haTkNJZ1B5cUxRdGU0aDAtbXlrZnQ2UWF0Q2FOcGw1WlZCOTItdWtMUjM4UkEtNg?oc=5",
    "date": "2026-12-02",
    "tag": "Result"
   },
@@ -558,14 +598,6 @@
    "title": "Virtual University Opens Spring 2027 Admissions for BS, ADP and Diploma Programs",
    "body": "Source: ProPakistani",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQSk5CbTJxemljR0h4dGVYa19xTGlRbENXUU94WU9RVVRpVUd1dGloUnBvMklmcVpXZHEyZHBuQ2tvR3RtNzJwVElTQW9tZmpKOHFlbkhSUjRGeU9IeHA0NFJGVElTbERaMnVlWVJCYmpTNW4tLXZLRjV2RTB3WDBSdEpKN3lqTlBWZk5fWVRkRFJyZDFjWkltN3F4VUdZVTZBXzJwMUtOVmI0MzE3UUdEQ2xPc3BlM1RrTUR30gG7AUFVX3lxTFBKTkJtMnF6aWNHSHh0ZVhrX3FMaVFsQ1dRT3hZT1FVVGlVR3V0aWhScG8ySWZxWldkcTJkcG5Da29HdG03MnBUSVNBb21mako4cWVuSFJSNEZ5T0h4cDQ0UkZUSVNsRFoydWVZUkJialM1bi0tdktGNXZFMHdYMFJ0Sko3eWpOUFZmTl9ZVGREUnJkMWNaSW03cXhVR1lVNkFfMnAxS05WYjQzMTdRR0RDbE9zcGUzVGtNRHc?oc=5",
-   "date": "2026-12-02",
-   "tag": "Admission"
-  },
-  {
-   "id": "b7e88b85061a",
-   "title": "University of Agriculture Faisalabad Announces Admissions 2026-Check Details",
-   "body": "Source: Bloom Pakistan",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMnlSVkctSTdkMUtJWlZLSXVSNm9pcl9selhVTk5lMTlCSWYzbklVMmFYYVdnTU1sRHd0R3J6d1FadHljbTlBNm5Wa3JDd1JFeE1fZnVqUDU4RnhJWFJvZDZKN2pTTXBra0JhalV4ZUJURXU1d2dURkp2U3pSV1F2Mjl5aDhNZGdYQTJxSEtZR1ZIMFhaYXE3eWdPRm1zVkplc1g0UUZB?oc=5",
    "date": "2026-12-02",
    "tag": "Admission"
   },
@@ -610,6 +642,30 @@
    "tag": "CSS / Jobs"
   },
   {
+   "id": "3a97df92c7c9",
+   "title": "BISE Lahore SSC Part-II Result 2026: Complete Statistical Breakdown",
+   "body": "Source: TechJuice",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPc19UWWNuYjdJb256aXUtQ2VrXzVYUzNGN1IyRnVwNTFTTTB5NHlwT0ZKOFE5RmY3b3Vqdk40UTlVblh1MDBRWGt4QnpfdDBCYk83eERsMG1KR0VUbzdCV2xmN3psaXozRFZPZVZuSmhoSl9tbzFUS2MtTXhCd0k2ZUxiQkpuSDBsUlQwcDNzMWZTNXZXSi1j?oc=5",
+   "date": "2026-12-02",
+   "tag": "Result"
+  },
+  {
+   "id": "e7193eee8a76",
+   "title": "FBISE announces matric second annual examination results 2026: How to check online",
+   "body": "Source: Daily Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQVlEck9zUjduUUpERjRaT2ZkT1paMllOX1NkUk9IT3ZMcXRQTkVGZUh0elNCeTZxSnJ6azhWTTZJcXVwNHpfLXlRQUxqalB1RUZsUmlQZU1rd3A4MXNNYUt6SjJyZnNiU0pjc0EwVGQyNmdDNGc0aVNqX1ZHd1hfRHlWa2VCbDJiY1ZSNjN3QS1EWUR0MFNGNGptU19Wa1hwNXktQXdfWW95QTR2T2NQWjREeFhUbXM1ODZEM1pSLUNWYmM?oc=5",
+   "date": "2026-12-02",
+   "tag": "Result"
+  },
+  {
+   "id": "b7e88b85061a",
+   "title": "University of Agriculture Faisalabad Announces Admissions 2026-Check Details",
+   "body": "Source: Bloom Pakistan",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNMnlSVkctSTdkMUtJWlZLSXVSNm9pcl9selhVTk5lMTlCSWYzbklVMmFYYVdnTU1sRHd0R3J6d1FadHljbTlBNm5Wa3JDd1JFeE1fZnVqUDU4RnhJWFJvZDZKN2pTTXBra0JhalV4ZUJURXU1d2dURkp2U3pSV1F2Mjl5aDhNZGdYQTJxSEtZR1ZIMFhaYXE3eWdPRm1zVkplc1g0UUZB?oc=5",
+   "date": "2026-12-02",
+   "tag": "Admission"
+  },
+  {
    "id": "76b3fa705e0b",
    "title": "BISE Lahore Matric Supplementary Result 2026 Update",
    "body": "Source: Daily Pakistan",
@@ -642,14 +698,6 @@
    "tag": "Admission"
   },
   {
-   "id": "5701f6f3356a",
-   "title": "BISE Faisalabad Sets Dates for Position Holders, Intermediate Results",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQbGh3cFpOZUV1MkxGYUQyel9EcDFoNHQ2OWVNUGRsSFNKTFBiRG01MFhJcGpuMHBIQUdJRTVmZE5tMjZBNEZDRzhRVUI4VTc1RnJ3UUNxT3EwczRyUXJnR2JNVEkxM1lTWXlZczFJZnlyX3lVaktjMWVqaHpSZ1c2NU0wLURPR3VHUkpsekpyVjBWZ0FMR2VxRUlR?oc=5",
-   "date": "2026-12-02",
-   "tag": "Result"
-  },
-  {
    "id": "65f330d38a41",
    "title": "FBISE HSSC Part I & II Results 2026 Date Officially Announced",
    "body": "Source: TechJuice",
@@ -672,54 +720,6 @@
    "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPZ05xR2RMMG9NYXVRaE1TVGJkd0h3enkzM3NCajNfYnQxdkRQbGxoRVlldTZuRWs2aEZRT1lEYWpibkZrUGtDdmloMnpwQVRFT3pBYjRqczN2SThlZXF2WkVrQ2VIY05mWUFEWUIzSlZOemVsNk45LW8wN2tTczZ6aGdNSkRfazhwSlg4Z0l3d2RQaFk?oc=5",
    "date": "2026-12-02",
    "tag": "Result"
-  },
-  {
-   "id": "5f7c131aaeef",
-   "title": "BISE Malakand Class 11 & 12 Results 2026 Officially Released",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPQ2tOX1AyNzU1bDJQSVZsOUxjNDZrS3A3MDBkYUZlODJ6V1JwcHNQUXN3a19jbzM1NDFTR3lpRjVqOWtXUmJpNWpXRVMweGpVNjdRYXVsa2o1WnhLUVpUZkZGbjhmVmx6Z2VIQnBTaEJNUGVHQUhvN25nUkN6aE1SNUhJdG42UTBXTlJybw?oc=5",
-   "date": "2026-12-01",
-   "tag": "Result"
-  },
-  {
-   "id": "704e2cbf1672",
-   "title": "Bahawalpur Board 12th Class Result 2026 Released",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBZYWNzQXFlNjNZM2c3X3dkYkZKanM2MkFqNFFOam1KaFhUQ21zdVpwa0ZxOUZ0LVpoNUkwRkJRRkxmV2xtVXd6QkJUSXFjcjllS2liS2JSRVhMVUJWSTI2eGRUQ3dwMVVYQ1FiSHRtbkNiTGVHUjkzNm5FSEVXekU?oc=5",
-   "date": "2026-12-01",
-   "tag": "Result"
-  },
-  {
-   "id": "64cd758d446c",
-   "title": "Lahore Student Jumps to Third in Matric Results After Marking Error Found",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOU3lSYkRFWGtzdUpmd0RRU3NENzZGQzlPMWNfMU1FOEVXZ0NSYUp4SDZsTXRacWs1SHZWbUZkT2JmNGRkMXQxVFpNVTlQdTc5b0VleFpQN1JyaUh5blNaTU4tUzVtUG9pa0JyVnBSNTV4UHI4WUNYUFpjc1g5RWZpeDA3QzhjTmlBenR5Yw?oc=5",
-   "date": "2026-12-01",
-   "tag": "Result"
-  },
-  {
-   "id": "e94cf21e87ff",
-   "title": "BISE Abbottabad Class 12 Result Gazette 2026 Officially Released",
-   "body": "Source: TechJuice",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONEpVX1lhVW1qVmpMVHpvaU53WW1QWERydzREbFNzRVVrcm9abGlvOGhyclBWZTB1dGpvcWFhN3RxTVF2UmNudDEzeEUwZzI3OHRuNnBpaXZhV0VLQUdmcDQ4bWpoVWt1X2FGTlBmN29PM3B2RDRCamhiNEhfbGIxc1FzYlQ5WUVJN0k4NW9RQThoRERk?oc=5",
-   "date": "2026-12-01",
-   "tag": "Result"
-  },
-  {
-   "id": "4ca741e9c604",
-   "title": "Best IBCC Equivalence Certificate Process 2027: Complete Guide",
-   "body": "Source: Academia Magazine",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOOGVjMEUzd0FCei01LTNVWmtpYlhzb2xiNGxGZi1JZzBCUUd5OF9pQ3RkeE5SaHRveHlmYnljZll0V2x6MGxoZjk5R0hXQnNPTHpaMnBUQWV0eHQ0YkRKZnYxQWVvZ3JodUlSSG5RQWlIRmdtdERUNlZoRGs4bmJGNw?oc=5",
-   "date": "2026-12-01",
-   "tag": "ECAT / NET"
-  },
-  {
-   "id": "6db56500f58b",
-   "title": "Bangladesh Announces 23 Fully Funded MBBS and BDS Scholarship Seats for Pakistani Students",
-   "body": "Source: Bloom Pakistan",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUVpScXBkOVl4ajdxb3dUdDNBbV9SMGlnMkM4UDAtRGpsTjhzVE5jcFNvNGo3TmJ6SWwzaHR0RXB0REtNZ0tZODN5dnpybXdRRDRoMnFPYnZ2UUNCSWpCNjdsWHNxajNKbld1VUotd2R2SDFqbUdGTENVeTJuZVB2UGozd0x5MHE2YThJYko0b0V2eW1kcVY5ejB3T190VnNFc3h5QUp5c0R2eXpfd0pHMTI5R3lYUE9B?oc=5",
-   "date": "2026-12-01",
-   "tag": "MDCAT"
   }
  ]
 }
